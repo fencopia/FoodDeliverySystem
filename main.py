@@ -39,7 +39,7 @@ def show_orders() -> None:
 
 
 def search_order() -> None:
-    """Тапсырысты ID бойынша іздейді....."""
+    """Тапсырысты ID бойынша іздейді."""
     order_id = input("Ізделетін тапсырыс ID енгізіңіз: ").strip()
     found = False
 
